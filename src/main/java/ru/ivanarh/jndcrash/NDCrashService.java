@@ -4,8 +4,9 @@ import android.app.Service;
 import android.content.Intent;
 import android.content.SharedPreferences;
 import android.os.IBinder;
-import android.support.annotation.CallSuper;
 import android.util.Log;
+
+import androidx.annotation.CallSuper;
 
 /**
  * Service for out-of-process crash handling daemon. Should be run from a separate process.
